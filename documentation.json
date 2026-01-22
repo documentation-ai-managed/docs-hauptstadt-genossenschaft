@@ -1,0 +1,125 @@
+{
+  "name": "Hauptstadt-genossenschaft",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#73c2bc"
+    },
+    "dark": {
+      "brand": "#96d1cd"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "home"
+              },
+              {
+                "title": "Getting Started",
+                "path": "getting-started",
+                "icon": "play"
+              }
+            ]
+          },
+          {
+            "group": "Project Overview",
+            "icon": "folder",
+            "pages": [
+              {
+                "title": "Project Features",
+                "path": "project-features",
+                "icon": "file-text"
+              }
+            ]
+          },
+          {
+            "group": "Cooperative Values",
+            "icon": "users",
+            "pages": [
+              {
+                "title": "Cooperative Principles",
+                "path": "cooperative-principles",
+                "icon": "book-open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Help Center",
+        "icon": "help-circle",
+        "pages": [
+          {
+            "title": "Help Center",
+            "path": "help-center",
+            "icon": "home"
+          },
+          {
+            "group": "FAQs",
+            "icon": "help-circle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Becoming a Member",
+                "path": "help-center/faq/becoming-a-member"
+              }
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "icon": "alert-circle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Cannot Access Member Portal",
+                "path": "help-center/troubleshooting/cannot-access-member-portal"
+              }
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book-open",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Apply for an Apartment",
+                "path": "help-center/guides/apply-for-an-apartment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}

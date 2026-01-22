@@ -1,0 +1,111 @@
+---
+title: Getting Started: Joining the Cooperative
+description: Learn the initial steps to become a member of Hauptstadt Genossenschaft and apply for housing in the Viererfeld/Mittelfeld project.
+---
+
+## Prerequisites
+
+Before applying, ensure you meet the eligibility requirements for Hauptstadt Genossenschaft membership.
+
+<Callout kind="info">
+  You must reside in or have strong ties to the Bern region, commit to cooperative principles, and contribute a minimum share capital of CHF 1,000. Priority goes to households with incomes `<120%` of the median Bern income and those with support needs.
+</Callout>
+
+| Requirement | Details |
+|-------------|---------|
+| Age | 18+ years |
+| Residency | Bern canton or willingness to relocate |
+| Income | Preferably `<CHF 100,000` household/year |
+| Share Capital | Minimum CHF 1,000 (refundable upon exit) |
+
+## Become a Member
+
+Follow these steps to join the cooperative.
+
+<Steps>
+  <Step title="Review Principles" icon="book-open">
+    Read the cooperative statutes on the [Hauptstadt Genossenschaft website](https://hauptstadt-genossenschaft.ch/satzung).
+  </Step>
+  <Step title="Submit Membership Form" icon="upload">
+    Download and complete the membership application form.
+
+````html
+<form action="https://hauptstadt-genossenschaft.ch/membership" method="POST">
+  <label>Name: <input type="text" name="name" required></label>
+  <label>Email: <input type="email" name="email" required></label>
+  <label>Share Amount: <input type="number" name="shares" min="1000" step="100"></label>
+  <button type="submit">Apply</button>
+</form>
+````
+  </Step>
+  <Step title="Pay Share Capital" icon="credit-card">
+    Transfer funds to IBAN `CH93 0076 0112 3456 7890 12` (Berner Kantonalbank).
+  </Step>
+  <Step title="Attend General Meeting" icon="users">
+    Join the next member assembly (quarterly in Bern).
+  </Step>
+</Steps>
+
+## Apply for Viererfeld/Mittelfeld Apartments
+
+Membership is required to apply for apartments in the Viererfeld/Mittelfeld project (200 units, completion 2026).
+
+<Tabs>
+  <Tab title="Single Applicant" icon="user">
+    Ideal for individuals or couples. Rents start at CHF 1,500/month for 60m².
+  </Tab>
+  <Tab title="Family Applicant" icon="users">
+    For households with children. Larger units (80-120m²) from CHF 2,200/month.
+  </Tab>
+  <Tab title="Support Needs" icon="shield">
+    Priority access with adapted units. Contact for accessibility details.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Applications open Q1 2025. Early membership increases selection chances.
+</Callout>
+
+## Required Documents and Timelines
+
+Prepare these documents for your apartment application:
+
+````markdown
+```yaml
+application:
+  proof_of_income: "Last 3 pay slips or tax return"
+  residency_proof: "Meldebestätigung (residence permit)"
+  references: "2 character references from employers/cooperatives"
+  preferences: "Unit size and community space interests"
+```
+````
+
+**Timelines:**
+- Membership approval: 4-6 weeks
+- Apartment lottery: Q2 2025
+- Move-in: 2026
+
+## Next Steps and Contacts
+
+<Columns cols={3}>
+  <Card title="Membership Inquiries" icon="mail" href="mailto:mitgliedschaft@hauptstadt-genossenschaft.ch">
+    Email for form questions.
+  </Card>
+  <Card title="Project Info" icon="home" href="https://hauptstadt-genossenschaft.ch/viererfeld">
+    View floor plans and community details.
+  </Card>
+  <Card title="Events" icon="calendar" href="https://hauptstadt-genossenschaft.ch/events">
+    Register for info sessions in Bern.
+  </Card>
+</Columns>
+
+<Expandable title="Frequently Asked Questions" default-open="true">
+  **Q: Can I apply without membership?**  
+  No, but join first—it's quick.
+
+  **Q: Are pets allowed?**  
+  Yes, in designated units.
+
+  **Q: Refund policy?**  
+  Full share capital refund after 5 years or upon exit approval.
+</Expandable>
